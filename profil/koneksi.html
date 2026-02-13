@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>PROFIL SAYA</title>
+
+<style>
+
+/* BACKGROUND GRADIENT MODERN */
+body{
+margin:0;
+font-family:Arial, sans-serif;
+
+/* warna gradasi cantik */
+background: linear-gradient(
+135deg,
+#ffffff,
+#764ba2,
+#fddb92
+);
+
+min-height:100vh;
+}
+
+/* HEADER */
+header{
+text-align:center;
+padding:20px;
+background:white; /* header jadi putih */
+color:#333; /* warna tulisan */
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+
+header h1{
+margin:0;
+}
+
+/* NAVBAR */
+nav{
+text-align:center;
+padding:15px;
+background:white;
+border-bottom:1px solid #ddd;
+}
+
+nav a{
+margin:0 15px;
+text-decoration:none;
+color:#333;
+font-weight:bold;
+}
+
+/* LAYOUT UTAMA */
+.container{
+width:90%;
+max-width:1100px;
+margin:40px auto;
+display:flex;
+gap:30px;
+}
+
+/* KONTEN KIRI */
+.main{
+flex:2;
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 0 15px rgba(0,0,0,0.2);
+}
+
+/* SIDEBAR KANAN */
+.sidebar{
+flex:1;
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 0 15px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+/* FOTO PROFIL */
+.profile-img{
+width:120px;
+height:120px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:15px;
+border:4px solid #007bff;
+}
+
+/* CARD PROJECT */
+.card{
+margin-top:20px;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+<h1>PROFIL SAYA</h1>
+<p>Web Developer Student</p>
+</header>
+
+<!-- NAVBAR -->
+<nav>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Project</a>
+<a href="#">Contact</a>
+</nav>
+
+<!-- LAYOUT -->
+<div class="container">
+
+<!-- BAGIAN KIRI -->
+<div class="main">
+<h2>TENTANG SAYA</h2>
+<p>
+Halo! Saya Yogi Pratama siswa kelas XI RPL.
+Saya Sekolah di SMK NEGERI 1 GALANG 
+Saya sedang belajar web development, PHP, dan rekayasa perangkat lunak.
+</p>
+
+<div class="card">
+<h3>Project Saya</h3>
+<img src="img/project.jpeg">
+<p>WEBSITE PENJADWALAN LAYANAN KOMINFO.</p>
+</div>
+
+</div>
+
+<!-- BAGIAN KANAN -->
+<div class="sidebar">
+<h2>Profil</h2>
+<img src="img/yogi.jpeg" class="profile-img">
+
+<p><b>NAMA:</b> YOGI PRATAMA</p>
+<p><b>KELAS:</b> XI RPL</p>
+<p><b>SEKOLAH:</b> SMK NEGERI 1 GALANG</p>
+<p><b>HOBI:</b> SEPAK BOLA</p>
+
+</div>
+
+</div>
+
+</body>
+</html>
